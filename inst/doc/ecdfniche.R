@@ -11,8 +11,8 @@ library(ECDFniche)
 
 ## -----------------------------------------------------------------------------
 set.seed(3)
-res1 <- ecdf_niche(n = 2)
-res1
+res1 <- ecdf_theoretical_niche(n = 2)
+res1$corplot
 
 ## -----------------------------------------------------------------------------
 res1$corplot
@@ -31,7 +31,7 @@ full_res$figure2 |> plot()
 full_res$figure3 |> plot()
 
 ## -----------------------------------------------------------------------------
-res_custom <- ecdf_niche(
+res_custom <- ecdf_theoretical_niche(
 n = 3,
 n_population = 20000,
 sample_sizes = seq(50, 1000, 50),
