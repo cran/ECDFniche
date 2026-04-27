@@ -1,12 +1,12 @@
-d1f799b42438e9f0f655904adb77a83b *DESCRIPTION
+48c03a29b6cb5d2dd0e88606ebeb0e2d *DESCRIPTION
 4b21786bd902867812ac3e3454820f1a *LICENSE
 fa0698ca17cfae0280f6d35e69bc1cd4 *NAMESPACE
-9bc8885cc1cce7e1792fcba8b918f48d *NEWS.md
+d68f32c9e1d5bada8137b72dd500e3bc *NEWS.md
 1815a593d3fc1d2623a00503aad05a94 *R/ecdf_compare_niche.R
 f8ba7c31a4cebb56c9689450541071d4 *R/ecdf_nonnormal_niche.R
 2bd3dd753eb25914995b3e56096b048f *R/ecdf_theoretical_niche.R
 1c59939ff9423f7f26f83249f1a9f34c *R/generated-globals.R
-286a99d00ac89dddc2ee1e6e015c48a1 *R/mahal.dist.R
+83064834afc0754ef78787c9020a03b4 *R/mahal.dist.R
 c2b77e3be59d230b6b501c7e0d57458d *R/plot.R
 1d426310fdad4e109a5b7c3f3bf0e219 *README.md
 b5a8fab1b706a67483bd0bf1f0bdd1ed *build/vignette.rds

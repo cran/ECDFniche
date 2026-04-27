@@ -1,7 +1,7 @@
 Package: ECDFniche
 Type: Package
 Title: Empirical Cumulative Distribution Function Niche Modeling Tools
-Version: 0.4
+Version: 0.5
 Authors@R: c(
     person("Luíz Fernando", "Esser", , "luizesser@gmail.com", role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0003-2982-7223")),
@@ -28,7 +28,7 @@ Config/roxyglobals/filename: generated-globals.R
 Config/roxyglobals/unique: TRUE
 URL: https://luizesser.github.io/ECDFniche/
 NeedsCompilation: no
-Packaged: 2026-04-27 17:20:20 UTC; luizesser
+Packaged: 2026-04-27 18:21:33 UTC; luizesser
 Author: Luíz Fernando Esser [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0003-2982-7223>),
   Matheus Baumgartner [aut] (ORCID:
@@ -38,4 +38,4 @@ Author: Luíz Fernando Esser [aut, cre, cph] (ORCID:
   Reginaldo Ré [aut] (ORCID: <https://orcid.org/0000-0001-6452-3466>)
 Maintainer: Luíz Fernando Esser <luizesser@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-04-27 17:40:08 UTC
+Date/Publication: 2026-04-27 18:40:09 UTC
